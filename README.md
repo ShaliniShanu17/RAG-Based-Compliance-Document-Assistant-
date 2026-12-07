@@ -101,7 +101,3 @@ streamlit run app.py
 - Free-tier inference API occasionally rate-limited (retry logic included)
 - Could be extended with a cross-encoder re-ranker for improved retrieval precision on longer documents
 
-## Author
-
-**Arnav Rana**
-[GitHub](https://github.com/arn897) · [LinkedIn](https://linkedin.com/in/arnav-rana-16b45b258) · rarnav10@gmail.com
